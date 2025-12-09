@@ -13,7 +13,7 @@ body {
 }
 header {
   background-color: var(--couleur-principale);
-  color: white;
+  color: rgb(208, 161, 161);
   text-align: center;
   padding: 40px;
 }
